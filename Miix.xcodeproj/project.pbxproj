@@ -7,10 +7,12 @@
 	objects = {
 
 /* Begin PBXFileReference section */
+        A10000000000000000000001 /* MiixUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; path = MiixUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		000000000000000000000120 /* Miix.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Miix.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+        A10000000000000000000002 /* MiixUITests */ = {isa = PBXFileSystemSynchronizedRootGroup; path = MiixUITests; sourceTree = "<group>"; };
 		000000000000000000000010 /* Miix */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = Miix;
@@ -31,6 +33,7 @@
 			isa = PBXGroup;
 			children = (
 				000000000000000000000010 /* Miix */,
+                A10000000000000000000002 /* MiixUITests */,
 				000000000000000000000020 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -39,6 +42,7 @@
 			isa = PBXGroup;
 			children = (
 				000000000000000000000120 /* Miix.app */,
+                A10000000000000000000001 /* MiixUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -46,6 +50,16 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+        A10000000000000000000003 /* MiixUITests */ = {
+            isa = PBXNativeTarget;
+            buildConfigurationList = A10000000000000000000004;
+            buildPhases = (A10000000000000000000005, A10000000000000000000006, A10000000000000000000007);
+            dependencies = (A10000000000000000000008);
+            fileSystemSynchronizedGroups = (A10000000000000000000002);
+            name = MiixUITests; productName = MiixUITests;
+            productReference = A10000000000000000000001;
+            productType = "com.apple.product-type.bundle.ui-testing";
+        };
 		000000000000000100000000 /* Miix */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 000000000000000110000000 /* Build configuration list for PBXNativeTarget "Miix" */;
@@ -94,6 +108,7 @@
 			projectRoot = "";
 			targets = (
 				000000000000000100000000 /* Miix */,
+                A10000000000000000000003 /* MiixUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -169,7 +184,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACOSX_DEPLOYMENT_TARGET = 27.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
@@ -233,7 +248,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 27.0;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
 				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
 				MACOSX_DEPLOYMENT_TARGET = 27.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
@@ -257,6 +272,9 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "용기의 치수를 측정하고 사진을 촬영하기 위해 카메라를 사용합니다.";
+				INFOPLIST_KEY_CFBundleDisplayName = Miix;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -275,13 +293,13 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
 		};
@@ -295,6 +313,9 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSCameraUsageDescription = "용기의 치수를 측정하고 사진을 촬영하기 위해 카메라를 사용합니다.";
+				INFOPLIST_KEY_CFBundleDisplayName = Miix;
+				INFOPLIST_KEY_UIUserInterfaceStyle = Light;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -313,13 +334,13 @@
 				REGISTER_APP_GROUPS = YES;
 				SDKROOT = auto;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
-				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx xros xrsimulator";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
 				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
 				SWIFT_EMIT_LOC_STRINGS = YES;
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
-				TARGETED_DEVICE_FAMILY = "1,2,7";
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -343,6 +364,39 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+        A10000000000000000000005 = {isa = PBXSourcesBuildPhase; files = (); };
+        A10000000000000000000006 = {isa = PBXFrameworksBuildPhase; files = (); };
+        A10000000000000000000007 = {isa = PBXResourcesBuildPhase; files = (); };
+        A10000000000000000000008 = {isa = PBXTargetDependency; target = 000000000000000100000000; targetProxy = A10000000000000000000009; };
+        A10000000000000000000009 = {isa = PBXContainerItemProxy; containerPortal = 000000000000000000000000; proxyType = 1; remoteGlobalIDString = 000000000000000100000000; remoteInfo = Miix; };
+        A10000000000000000000004 = {isa = XCConfigurationList; buildConfigurations = (A10000000000000000000010, A10000000000000000000011); defaultConfigurationIsVisible = 0; defaultConfigurationName = Release; };
+
+        A10000000000000000000010 = {isa = XCBuildConfiguration; name = Debug; buildSettings = {
+            GENERATE_INFOPLIST_FILE = YES;
+            PRODUCT_NAME = "$(TARGET_NAME)";
+            PRODUCT_BUNDLE_IDENTIFIER = devplaceholder.Miix.UITests;
+            SDKROOT = iphoneos;
+            SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+            IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+            TARGETED_DEVICE_FAMILY = "1,2";
+            SWIFT_VERSION = 5.0;
+            TEST_TARGET_NAME = Miix;
+            CODE_SIGN_STYLE = Automatic;
+        }; };
+
+        A10000000000000000000011 = {isa = XCBuildConfiguration; name = Release; buildSettings = {
+            GENERATE_INFOPLIST_FILE = YES;
+            PRODUCT_NAME = "$(TARGET_NAME)";
+            PRODUCT_BUNDLE_IDENTIFIER = devplaceholder.Miix.UITests;
+            SDKROOT = iphoneos;
+            SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+            IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+            TARGETED_DEVICE_FAMILY = "1,2";
+            SWIFT_VERSION = 5.0;
+            TEST_TARGET_NAME = Miix;
+            CODE_SIGN_STYLE = Automatic;
+        }; };
+
 	};
 	rootObject = 000000000000000000000000 /* Project object */;
 }

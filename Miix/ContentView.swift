@@ -1,17 +1,20 @@
 import SwiftUI
-import Playgrounds
 
 struct ContentView: View {
+    @State private var model = BakingModel()
+
     var body: some View {
-        Text("Hello, world!")
-            .padding()
+        TabView {
+            Tab("홈", systemImage: "house") { HomeNavigationView() }
+            Tab("내 용기", systemImage: "mug") { VesselLibraryView() }
+            Tab("기록", systemImage: "book.closed") { MeasurementHistoryView() }
+        }
+        .tint(Theme.butter)
+        .environment(model)
+        .preferredColorScheme(.light)
     }
 }
 
 #Preview {
     ContentView()
-}
-
-#Playground {
-    _ = 1 + 2
 }
